@@ -1,0 +1,10 @@
+{
+  "version": "v0.9.2",
+  "releaseDate": "2026-09-01",
+  "description": "Version v0.9.2 is now available.",
+  "breaking": false,
+  "requiresNewPassword": false,
+  "downloadUrl": "https://github.com/sethmisenar/411_labs_releases/releases/download/v0.9.2/sec411-labs-v0.9.2.zip",
+  "changelog": "https://github.com/sethmisenar/411_labs_releases/releases/tag/v0.9.2",
+  "setupVideoUrl": null
+}

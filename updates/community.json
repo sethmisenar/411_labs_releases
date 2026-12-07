@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-03-06T00:00:00Z",
+  "slack": {
+    "workspaceName": "Context Security AI",
+    "inviteUrl": "https://join.slack.com/t/contextsecurity-ai/shared_invite/zt-3pdyiqjeb-xcNwOQyVBaW_jJbziNdjdg",
+    "inviteLinkExpires": "2026-03-08",
+    "commands": [
+      { "command": "/sec411 \"ZIP_PASSWORD\"", "description": "Verify enrollment & unlock private channels" },
+      { "command": "/support", "description": "Submit a support ticket" }
+    ],
+    "channels": [
+      { "name": "#sec411-general", "description": "Course discussion" },
+      { "name": "#sec411-labs", "description": "Lab help & troubleshooting" },
+      { "name": "#sec411-questions", "description": "Course content Q&A" }
+    ]
+  },
+  "resources": []
+}
